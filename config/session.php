@@ -125,7 +125,7 @@ return [
     |
     */
 
-    'cookie' => (! empty(env('SESSION_COOKIE'))) ? env('SESSION_COOKIE') : 'kb_finvest_session',
+    'cookie' => (! empty(env('SESSION_COOKIE'))) ? env('SESSION_COOKIE') : 'kb_finserv_session',
 
     /*
     |--------------------------------------------------------------------------

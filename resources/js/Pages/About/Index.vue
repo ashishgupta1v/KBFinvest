@@ -21,7 +21,7 @@ const never = computed(() => props.data.never || []);
 
 <template>
   <AppLayout>
-    <Head title="About — Kulwinder Singh & KB Finvest Ludhiana" />
+    <Head title="About — Kulwinder Singh & KB Finserv Ludhiana" />
 
     <!-- Hero Header with Ambient Glow -->
     <section class="relative py-16 lg:py-20 border-b border-kb-line bg-gradient-to-b from-kb-surface-2/60 via-kb-surface/40 to-kb-surface overflow-hidden">
@@ -35,7 +35,7 @@ const never = computed(() => props.data.never || []);
             <span>Independent & Fiduciary-Aligned Practice</span>
           </div>
           <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold font-display tracking-tight text-kb-text">
-            The person behind <span class="italic text-gold-gradient font-serif inline-block">KB Finvest</span>
+            The person behind <span class="italic text-gold-gradient font-serif inline-block">KB Finserv</span>
           </h1>
           <p class="text-base sm:text-lg text-kb-body leading-relaxed max-w-2xl">
             Founded by <strong>Kulwinder Singh</strong> in Central Town, Ludhiana. Built on the belief that families and businesses deserve unified financial guidance across investments, insurance, and lending without hidden agendas.
@@ -185,7 +185,7 @@ const never = computed(() => props.data.never || []);
             </div>
             <div class="p-4 sm:p-5 bg-amber-500/15 font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-amber-600 dark:bg-amber-400"></span>
-              <span>How KB Finvest Runs Instead</span>
+              <span>How KB Finserv Runs Instead</span>
             </div>
           </div>
           <div class="divide-y divide-kb-line/40">
@@ -204,7 +204,7 @@ const never = computed(() => props.data.never || []);
               <div class="p-4 sm:p-5 text-kb-text font-medium flex items-start gap-3 bg-amber-500/5">
                 <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm leading-none shrink-0 mt-0.5">✓</span>
                 <div>
-                  <span class="md:hidden text-[10px] font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 block mb-0.5">KB Finvest Approach</span>
+                  <span class="md:hidden text-[10px] font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 block mb-0.5">KB Finserv Approach</span>
                   <span class="leading-relaxed">{{ row[1] }}</span>
                 </div>
               </div>

@@ -14,7 +14,7 @@ defineProps({
   },
   alt: {
     type: String,
-    default: 'KB Finvest — Invest Smart. Grow Secure.',
+    default: 'KB Finserv — Invest Smart. Grow Secure.',
   },
 });
 </script>
@@ -30,11 +30,11 @@ defineProps({
   >
     <!-- Official Brand Logo (Both Light & Dark) -->
     <img
-      src="/images/kb-finvest-logo-transparent.png"
+      src="/images/kb-finserv-logo-transparent.png"
       :alt="alt"
       class="w-auto h-full object-contain pointer-events-none select-none"
-      width="1014"
-      height="378"
+      width="1918"
+      height="592"
       loading="eager"
       decoding="async"
     />

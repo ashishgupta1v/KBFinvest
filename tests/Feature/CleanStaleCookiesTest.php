@@ -12,7 +12,8 @@ class CleanStaleCookiesTest extends TestCase
         $response = $this->withCookies([
             'laravel-session' => 'legacy-encrypted-value',
             'S11JTKkLcVDKISMdJ3kdcSDDe70gJTcEBvYNq6ps' => 'stale-random-cookie',
-            'kb_finvest_session' => 'active-session-id',
+            'kb_finvest_session' => 'legacy-rebrand-cookie',
+            'kb_finserv_session' => 'active-session-id',
         ])->get('/book');
 
         $response->assertStatus(200);
@@ -20,5 +21,6 @@ class CleanStaleCookiesTest extends TestCase
         // Assert that the obsolete cookies receive expiration / deletion headers
         $response->assertCookieExpired('laravel-session');
         $response->assertCookieExpired('S11JTKkLcVDKISMdJ3kdcSDDe70gJTcEBvYNq6ps');
+        $response->assertCookieExpired('kb_finvest_session');
     }
 }

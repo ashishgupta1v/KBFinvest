@@ -57,7 +57,7 @@ onMounted(() => {
       if (yearsParam) noteDetails.push(`Horizon: ${yearsParam} years`);
       if (resultParam) noteDetails.push(`Estimated Outcome: ${resultParam}`);
       if (noteDetails.length) {
-        form.notes = `[Pre-calculated with KB Finvest Tool] ${noteDetails.join(' | ')}`;
+        form.notes = `[Pre-calculated with KB Finserv Tool] ${noteDetails.join(' | ')}`;
       }
 
       // Automatically advance to Step 2 for high conversion
@@ -246,7 +246,7 @@ const googleCalendarUrl = computed(() => {
   const end = new Date(start.getTime() + 30 * 60000);
   const fmt = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 
-  const title = encodeURIComponent(`KB Finvest Consultation — ${form.topic}`);
+  const title = encodeURIComponent(`KB Finserv Consultation — ${form.topic}`);
   const mapLink = form.mode === 'Office visit' ? '\nMap: https://maps.app.goo.gl/KuroHh51TGhBCMMz7?g_st=aw' : '';
   const details = encodeURIComponent(`30-minute private consultation with Kulwinder Singh (+91 79734 61669).\nMode: ${form.mode}\nClient: ${form.name}${mapLink}`);
   const location = encodeURIComponent(form.mode === 'Office visit' ? '179-A, St. No. 1, Central Town, Ludhiana, Punjab' : form.mode);
@@ -262,15 +262,15 @@ function downloadIcs() {
   const icsContent = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//KB Finvest//Appointment//EN',
+    'PRODID:-//KB Finserv//Appointment//EN',
     'BEGIN:VEVENT',
-    `UID:${Date.now()}@kbfinvest`,
+    `UID:${Date.now()}@kbfinserv.com`,
     `DTSTAMP:${f(new Date())}`,
     `DTSTART:${f(start)}`,
     `DTEND:${f(end)}`,
-    `SUMMARY:KB Finvest Consultation — ${form.topic}`,
+    `SUMMARY:KB Finserv Consultation — ${form.topic}`,
     `LOCATION:${form.mode === 'Office visit' ? '179-A, Central Town, Ludhiana' : form.mode}`,
-    `DESCRIPTION:30-minute consultation with Kulwinder Singh, KB Finvest (+91 79734 61669).${form.mode === 'Office visit' ? ' Location: https://maps.app.goo.gl/KuroHh51TGhBCMMz7?g_st=aw' : ''}`,
+    `DESCRIPTION:30-minute consultation with Kulwinder Singh, KB Finserv (+91 79734 61669).${form.mode === 'Office visit' ? ' Location: https://maps.app.goo.gl/KuroHh51TGhBCMMz7?g_st=aw' : ''}`,
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n');
@@ -278,14 +278,14 @@ function downloadIcs() {
   const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
   const link = document.createElement('a');
   link.href = URL.createObjectURL(blob);
-  link.download = `KB-Finvest-Appointment-${form.date}.ics`;
+  link.download = `KB-Finserv-Appointment-${form.date}.ics`;
   link.click();
 }
 </script>
 
 <template>
   <AppLayout>
-    <Head title="Book a 30-min Consultation — KB Finvest Ludhiana" />
+    <Head title="Book a 30-min Consultation — KB Finserv Ludhiana" />
 
     <!-- Hero Header with Ambient Glow -->
     <section class="relative py-16 lg:py-20 border-b border-kb-line bg-gradient-to-b from-kb-surface-2/60 via-kb-surface/40 to-kb-surface overflow-hidden">
@@ -1055,7 +1055,7 @@ function downloadIcs() {
                   <span>Call Office</span>
                 </a>
                 <a
-                  href="https://wa.me/917973461669?text=Hello%20KB%20Finvest,%20I%20would%20like%20to%20speak%20with%20Kulwinder%20Singh."
+                  href="https://wa.me/917973461669?text=Hello%20KB%20Finserv,%20I%20would%20like%20to%20speak%20with%20Kulwinder%20Singh."
                   target="_blank"
                   rel="noopener"
                   class="min-h-[44px] py-2.5 px-3 rounded-xl border border-emerald-500/30 text-emerald-700 bg-emerald-500/10 hover:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-400 dark:bg-emerald-950/20 dark:hover:bg-emerald-950/40 transition text-xs font-bold flex items-center justify-center gap-2"

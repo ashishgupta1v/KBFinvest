@@ -55,7 +55,7 @@ class SendAppointmentWebhook
 
             $response = Http::timeout(8)
                 ->withHeaders([
-                    'User-Agent' => 'KBFinvest-Webhook/1.0',
+                    'User-Agent' => 'KBFinserv-Webhook/1.0',
                     'Content-Type' => 'application/json',
                 ])
                 ->post($url, $payload);
@@ -99,7 +99,7 @@ class SendAppointmentWebhook
 
             if ($response->status() === 400 && str_contains(strtolower($response->body()), 'queue')) {
                 Log::error('zapier.booking_webhook.queue_full', array_merge($context, [
-                    'action_required' => 'Make.com scenario queue is full. Go to make.com, open the KB Finvest scenario, and clear the queue or upgrade the plan.',
+                    'action_required' => 'Make.com scenario queue is full. Go to make.com, open the KB Finserv scenario, and clear the queue or upgrade the plan.',
                     'calendar_fallback' => 'Client can still use the Add to Google Calendar button on the confirmation screen.',
                 ]));
             } else {
@@ -120,16 +120,16 @@ class SendAppointmentWebhook
         [$startTime, $endTime, $startFormatted, $endFormatted] = $this->resolveStartAndEndTime($appointment->date, $appointment->time);
 
         $location = match ($appointment->mode) {
-            'Office visit' => 'KB Finvest, 179-A, St. No. 1, Central Town, Near Hotel Keys, Ludhiana, Punjab 142022 (https://maps.app.goo.gl/KuroHh51TGhBCMMz7?g_st=aw)',
+            'Office visit' => 'KB Finserv, 179-A, St. No. 1, Central Town, Near Hotel Keys, Ludhiana, Punjab 142022 (https://maps.app.goo.gl/KuroHh51TGhBCMMz7?g_st=aw)',
             'Phone call' => 'Phone Call (+91 79734 61669 / '.$appointment->phone.')',
             'Video call' => 'Google Meet / Online Video Call',
-            default => 'KB Finvest, Ludhiana',
+            default => 'KB Finserv, Ludhiana',
         };
 
-        $summary = "KB Finvest Consultation — {$appointment->name} ({$appointment->topic})";
+        $summary = "KB Finserv Consultation — {$appointment->name} ({$appointment->topic})";
 
         $description = implode("\n", [
-            'KB Finvest Appointment Confirmation',
+            'KB Finserv Appointment Confirmation',
             '------------------------------------',
             "Client Name: {$appointment->name}",
             "Phone: {$appointment->phone}",
@@ -142,7 +142,7 @@ class SendAppointmentWebhook
             'Client Notes: '.($appointment->notes ?: 'None'),
             '',
             'Consultant: Kulwinder Singh (+91 79734 61669)',
-            'Booked through: KB Finvest Website (Central Town, Ludhiana)',
+            'Booked through: KB Finserv Website (Central Town, Ludhiana)',
         ]);
 
         return [

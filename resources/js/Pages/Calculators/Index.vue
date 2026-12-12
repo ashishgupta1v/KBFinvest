@@ -62,7 +62,7 @@ function copyCalculationSummary() {
   if (!c || !res) return;
 
   const rows = (res.rows || []).map(([lbl, val]) => `• ${lbl}: ${val}`).join('\n');
-  const summaryText = `📊 ${c.title} — KB Finvest Calculation\nOutcome: ${res.big} (${res.sub || ''})\n${rows}\n\nCalculated at: https://kbfinvest.com/calculators\nBook Strategy Call: +91 79734 61669`;
+  const summaryText = `📊 ${c.title} — KB Finserv Calculation\nOutcome: ${res.big} (${res.sub || ''})\n${rows}\n\nCalculated at: https://kbfinserv.com/calculators\nBook Strategy Call: +91 79734 61669`;
 
   const onCopied = () => {
     copied.value = true;
@@ -436,7 +436,7 @@ const result = computed(() => {
         { cls: 'ln-a', label: 'Total Value', vals: chartValsFv },
         { cls: 'ln-b', label: 'Invested', vals: chartValsInv },
       ],
-      wa: `I used the KB Finvest SIP calculator: ${inr(p)} a month for ${y} years at ${r}%. Estimated returns: ${inr(returns)} (Total Value: ${shortInr(fv)}). Can we discuss this?`,
+      wa: `I used the KB Finserv SIP calculator: ${inr(p)} a month for ${y} years at ${r}%. Estimated returns: ${inr(returns)} (Total Value: ${shortInr(fv)}). Can we discuss this?`,
     };
   }
 
@@ -1010,7 +1010,7 @@ const result = computed(() => {
         { l: 'CGTMSE trust guarantee', v: guaranteeAmount, c: '#D4A537', t: inr(guaranteeAmount) },
         { l: 'Bank retained risk', v: uncoveredAmount, c: '#3B7BD0', t: inr(uncoveredAmount) },
       ],
-      wa: `I checked CGTMSE eligibility for a ₹${shortInr(amt)} credit facility. Can KB Finvest assist with project report and bank facilitation?`,
+      wa: `I checked CGTMSE eligibility for a ₹${shortInr(amt)} credit facility. Can KB Finserv assist with project report and bank facilitation?`,
     };
   }
 
@@ -1095,7 +1095,7 @@ const result = computed(() => {
     sub: 'Adjust inputs on the left',
     rows: [],
     chartType: 'none',
-    wa: `Hello KB Finvest, I used your calculators on the site.`,
+    wa: `Hello KB Finserv, I used your calculators on the site.`,
   };
 });
 
@@ -1557,12 +1557,12 @@ const sipMilestones = computed(() => {
               <!-- Letterhead -->
               <div class="flex items-center justify-between border-b border-kb-line pb-3">
                 <div>
-                  <div class="text-base font-bold font-display text-gold-gradient">KB Finvest Advisory</div>
+                  <div class="text-base font-bold font-display text-gold-gradient">KB Finserv Advisory</div>
                   <div class="text-[10px] text-kb-muted font-mono">AMFI-Registered · IRDAI-Licensed · CGTMSE Facilitation</div>
                 </div>
                 <div class="text-right text-[10px] text-kb-muted font-mono">
                   <div>{{ new Date().toLocaleDateString('en-IN', { day:'2-digit', month:'short', year:'numeric' }) }}</div>
-                  <div class="text-kb-accent">kbfinvest.com</div>
+                  <div class="text-kb-accent">kbfinserv.com</div>
                 </div>
               </div>
 
@@ -1589,7 +1589,7 @@ const sipMilestones = computed(() => {
 
               <!-- Footer disclaimer -->
               <div class="text-[9px] text-kb-muted pt-2 border-t border-kb-line/30 leading-relaxed">
-                This is an illustrative estimate only — not a quote, sanction, or financial advice. All figures are subject to market conditions and regulatory norms. Contact KB Finvest before making financial decisions.
+                This is an illustrative estimate only — not a quote, sanction, or financial advice. All figures are subject to market conditions and regulatory norms. Contact KB Finserv before making financial decisions.
               </div>
             </div>
 

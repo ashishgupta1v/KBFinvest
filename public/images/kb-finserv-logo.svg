@@ -1,17 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 126" width="100%" height="100%" fill="none" class="kb-finvest-logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 126" width="100%" height="100%" fill="none" class="kb-finserv-logo">
   <defs>
     <!-- Gold Metallic Gradients -->
     <linearGradient id="kbGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDF4D7"/>
-      <stop offset="25%" stop-color="#F1D793"/>
-      <stop offset="55%" stop-color="#D4A537"/>
-      <stop offset="100%" stop-color="#9C7420"/>
+      <stop offset="0%" stop-color="#F6E2A2"/>
+      <stop offset="28%" stop-color="#E8C262"/>
+      <stop offset="62%" stop-color="#C99628"/>
+      <stop offset="100%" stop-color="#8F6714"/>
     </linearGradient>
 
     <linearGradient id="kbGoldBar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#C5972D"/>
       <stop offset="40%" stop-color="#EFD08A"/>
       <stop offset="100%" stop-color="#9C7420"/>
+    </linearGradient>
+
+    <!-- Royal Blue Gradient for Unified Brand Wordmark "KB" -->
+    <linearGradient id="kbBlueWordGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A94EA"/>
+      <stop offset="50%" stop-color="#2566BA"/>
+      <stop offset="100%" stop-color="#143F7D"/>
     </linearGradient>
 
     <!-- Blue Bar Gradients -->
@@ -52,15 +59,15 @@
       <stop offset="100%" stop-color="#6B4D0D"/>
     </linearGradient>
 
-    <linearGradient id="kbRuleGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="kbRuleGradLeft" gradientUnits="userSpaceOnUse" x1="8" y1="114" x2="100" y2="114">
       <stop offset="0%" stop-color="#D4A537" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#D4A537" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#D4A537" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#D4A537"/>
     </linearGradient>
 
-    <linearGradient id="kbRuleGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="kbRuleGradRight" gradientUnits="userSpaceOnUse" x1="292" y1="114" x2="384" y2="114">
       <stop offset="0%" stop-color="#D4A537"/>
-      <stop offset="50%" stop-color="#D4A537" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#D4A537" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#D4A537" stop-opacity="0"/>
     </linearGradient>
   </defs>
@@ -72,12 +79,12 @@
       fill: none;
     }
     .kb-logo-text-kb {
-      fill: var(--kb-text, #FFFFFF);
+      fill: var(--kb-logo-kb-fill, url(#kbBlueWordGrad));
       font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
-    .kb-logo-text-finvest {
+    .kb-logo-text-finserv {
       fill: url(#kbGoldGrad);
       font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
       font-style: italic;
@@ -85,7 +92,7 @@
       letter-spacing: -0.01em;
     }
     .kb-logo-tagline {
-      fill: var(--kb-body, #CBD6E8);
+      fill: var(--kb-logo-tagline-fill, #B88B27);
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       font-size: 8px;
       font-weight: 700;
@@ -96,13 +103,9 @@
       stroke: #1E3A8A;
       stroke-opacity: 0.35;
     }
-    :root[data-theme="light"] .kb-logo-text-kb,
-    html[data-theme="light"] .kb-logo-text-kb {
-      fill: #0A1526;
-    }
     :root[data-theme="light"] .kb-logo-tagline,
     html[data-theme="light"] .kb-logo-tagline {
-      fill: #475569;
+      fill: #334155;
     }
   </style>
 
@@ -145,10 +148,10 @@
   <g id="kb-arrow">
     <!-- Dark Under-Bevel / Drop Edge -->
     <path d="M 0 110 C 15 106, 38 88, 64 63 C 82 45, 96 28, 107 15 L 105 23 C 94 36, 80 52, 62 70 C 37 94, 15 110, 0 114 Z" fill="url(#kbArrowShadow)" opacity="0.85" />
-    
+
     <!-- Main Gold Swoosh Body -->
     <path d="M 1 109 C 18 104, 40 85, 66 61 C 84 43, 98 26, 108 14 L 100 21 C 81 40, 64 58, 43 78 C 24 96, 11 105, 1 109 Z" fill="url(#kbArrowBody)" />
-    
+
     <!-- Spine Highlight -->
     <path d="M 2 108 C 20 102, 42 84, 67 60 C 85 42, 99 25, 108 14" stroke="url(#kbArrowSpine)" stroke-width="1.8" stroke-linecap="round" fill="none" />
 
@@ -158,22 +161,22 @@
     <polygon points="106,6 117,14 111,16 106,6" fill="#FFF4D2" opacity="0.6" />
   </g>
 
-  <!-- ================= GROUP 4: WORDMARK "KB Finvest" ================= -->
+  <!-- ================= GROUP 4: WORDMARK "KB Finserv" ================= -->
   <!-- "KB" Serif Wordmark -->
   <text x="96" y="88" class="kb-logo-text-kb" font-size="62">KB</text>
 
-  <!-- "Finvest" Italic Script Wordmark -->
-  <text x="180" y="87" class="kb-logo-text-finvest" font-size="56">Finvest</text>
+  <!-- "Finserv" Italic Script Wordmark -->
+  <text x="188" y="87" class="kb-logo-text-finserv" font-size="56">Finserv</text>
 
   <!-- ================= GROUP 5: TAGLINE & DIVIDERS ================= -->
   <!-- Left Tapered Rule -->
-  <path d="M 8 113 L 64 113" stroke="url(#kbRuleGradLeft)" stroke-width="1.8" stroke-linecap="round" />
-  <circle cx="65" cy="113" r="1.2" fill="#D4A537" />
+  <path d="M 8 114 L 96 114" stroke="url(#kbRuleGradLeft)" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="98" cy="114" r="1.2" fill="#D4A537" />
 
   <!-- Slogan / Tagline -->
-  <text x="69" y="116" class="kb-logo-tagline">INVEST SMART. GROW SECURE.</text>
+  <text x="196" y="117" text-anchor="middle" class="kb-logo-tagline">INVEST SMART. GROW SECURE.</text>
 
   <!-- Right Tapered Rule -->
-  <circle cx="282" cy="113" r="1.2" fill="#D4A537" />
-  <path d="M 283 113 L 348 113" stroke="url(#kbRuleGradRight)" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="294" cy="114" r="1.2" fill="#D4A537" />
+  <path d="M 296 114 L 384 114" stroke="url(#kbRuleGradRight)" stroke-width="1.6" stroke-linecap="round" />
 </svg>

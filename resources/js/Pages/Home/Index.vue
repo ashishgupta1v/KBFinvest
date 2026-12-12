@@ -228,7 +228,7 @@ function fmtInr(n) {
                 <span>Book a free consultation</span>
               </Link>
               <a
-                href="https://wa.me/917973461669?text=Hello%20KB%20Finvest,%20I%20would%20like%20to%20consult%20you."
+                href="https://wa.me/917973461669?text=Hello%20KB%20Finserv,%20I%20would%20like%20to%20consult%20you."
                 target="_blank"
                 rel="noopener"
                 class="w-full sm:w-auto min-h-[44px] justify-center px-6 py-3.5 rounded-xl font-semibold text-sm border border-emerald-500/30 text-emerald-700 bg-emerald-500/10 hover:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-400 dark:bg-emerald-950/30 dark:hover:bg-emerald-950/50 transition flex items-center gap-2 active:scale-95"
@@ -576,7 +576,7 @@ function fmtInr(n) {
             <div>
               <div class="font-bold text-kb-text text-sm">Deals in All 40+ AMCs in India</div>
               <p class="text-xs text-kb-muted mt-0.5">
-                In addition to the premier fund houses highlighted above, KB Finvest deals in mutual fund schemes across every SEBI-registered Asset Management Company (AMC) via the NJ Wealth Partner Network with 100% unbiased portfolio allocation.
+                In addition to the premier fund houses highlighted above, KB Finserv deals in mutual fund schemes across every SEBI-registered Asset Management Company (AMC) via the NJ Wealth Partner Network with 100% unbiased portfolio allocation.
               </p>
             </div>
           </div>
@@ -652,7 +652,7 @@ function fmtInr(n) {
             Five pillars, one <span class="italic text-gold-gradient font-serif">trusted desk</span>
           </h2>
           <p class="text-sm text-kb-body leading-relaxed">
-            Most families end up with a fund agent, an insurance agent, and a loan broker who never speak to each other. KB Finvest sits across all three so your entire financial picture holds together.
+            Most families end up with a fund agent, an insurance agent, and a loan broker who never speak to each other. KB Finserv sits across all three so your entire financial picture holds together.
           </p>
         </div>
 
@@ -917,7 +917,7 @@ function fmtInr(n) {
             Meet <span class="italic text-gold-gradient font-serif">Kulwinder Singh</span>
           </h2>
           <p class="text-sm sm:text-base text-kb-body leading-relaxed max-w-2xl mx-auto">
-            Founder & Principal Investment Advisor at KB Finvest. Your dedicated, relationship-led guide for wealth creation, family insurance, and business credit in Ludhiana.
+            Founder & Principal Investment Advisor at KB Finserv. Your dedicated, relationship-led guide for wealth creation, family insurance, and business credit in Ludhiana.
           </p>
         </div>
 
@@ -969,7 +969,7 @@ function fmtInr(n) {
               <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-kb-text space-y-1.5 relative">
                 <div class="text-[11px] font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
                   <SvgIcon name="i-star" className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-                  <span>The KB Finvest Commitment</span>
+                  <span>The KB Finserv Commitment</span>
                 </div>
                 <div class="text-xl sm:text-2xl font-display font-bold text-kb-text tracking-tight">
                   "Smart Investments. Secure Future."
@@ -981,14 +981,14 @@ function fmtInr(n) {
 
               <!-- Personal Statement -->
               <p class="text-sm text-kb-body leading-relaxed">
-                When you entrust your investments or family protection to KB Finvest, you don't talk to a revolving bank sales representative or an automated algorithm. You deal directly with me. Every portfolio review is conducted with complete fiduciary transparency, zero hidden charges, and personal advocacy when you need it most.
+                When you entrust your investments or family protection to KB Finserv, you don't talk to a revolving bank sales representative or an automated algorithm. You deal directly with me. Every portfolio review is conducted with complete fiduciary transparency, zero hidden charges, and personal advocacy when you need it most.
               </p>
 
               <!-- The 4 Core Pillars from the Poster -->
               <div class="space-y-2.5">
                 <div class="text-xs font-bold uppercase tracking-wider text-kb-accent flex items-center gap-1.5">
                   <SvgIcon name="i-check" className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                  <span>Why Choose KB Finvest?</span>
+                  <span>Why Choose KB Finserv?</span>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                   <div class="p-3.5 rounded-xl bg-kb-surface-2/80 border border-kb-border/50 hover:border-amber-400/50 transition shadow-sm">
@@ -1046,9 +1046,9 @@ function fmtInr(n) {
                       <SvgIcon name="i-mail" className="w-3.5 h-3.5 text-kb-accent" />
                       <span>ks_sandhu07@yahoo.co.in</span>
                     </a>
-                    <a href="https://www.instagram.com/kb_finvest_" target="_blank" rel="noopener" class="hover:text-pink-400 transition flex items-center gap-1.5 text-pink-400 font-medium">
+                    <a href="https://www.instagram.com/kbfinserv" target="_blank" rel="noopener" class="hover:text-pink-400 transition flex items-center gap-1.5 text-pink-400 font-medium">
                       <SvgIcon name="instagram" className="w-3.5 h-3.5 text-pink-400" />
-                      <span>@kb_finvest_</span>
+                      <span>@kbfinserv</span>
                     </a>
                   </div>
                   <a
@@ -1073,7 +1073,7 @@ function fmtInr(n) {
                     <span>Book 30m</span>
                   </Link>
                   <a
-                    href="https://wa.me/917973461669?text=Hello%20Kulwinder%20ji,%20I%20saw%20your%20profile%20on%20KB%20Finvest%20and%20would%20like%20to%20consult%20you."
+                    href="https://wa.me/917973461669?text=Hello%20Kulwinder%20ji,%20I%20saw%20your%20profile%20on%20KB%20Finserv%20and%20would%20like%20to%20consult%20you."
                     target="_blank"
                     rel="noopener"
                     class="px-4 py-2.5 rounded-xl border border-emerald-500/30 text-emerald-700 bg-emerald-500/10 hover:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-400 dark:bg-emerald-950/40 dark:hover:bg-emerald-950/60 transition flex items-center justify-center gap-1.5 text-xs font-semibold"
@@ -1090,7 +1090,7 @@ function fmtInr(n) {
       </div>
     </section>
 
-    <!-- INTERACTIVE COMPARISON MATRIX: WHY KB FINVEST -->
+    <!-- INTERACTIVE COMPARISON MATRIX: WHY KB FINSERV -->
     <section class="py-20 border-b border-kb-line bg-kb-surface/20 relative overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div v-reveal class="text-center max-w-3xl mx-auto mb-14 space-y-3">
@@ -1098,7 +1098,7 @@ function fmtInr(n) {
             Unbiased Comparison
           </div>
           <h2 class="text-3xl sm:text-4xl font-bold font-display">
-            Why families choose KB Finvest over <span class="italic text-gold-gradient font-serif">Bank RMs or Apps</span>
+            Why families choose KB Finserv over <span class="italic text-gold-gradient font-serif">Bank RMs or Apps</span>
           </h2>
           <p class="text-sm text-kb-body leading-relaxed">
             Financial decisions shouldn't be governed by a call center algorithm or a bank relationship manager trying to meet a monthly sales quota.
@@ -1122,10 +1122,10 @@ function fmtInr(n) {
               </div>
             </div>
 
-            <!-- KB Finvest Column (Highlighted) -->
+            <!-- KB Finserv Column (Highlighted) -->
             <div class="p-6 rounded-2xl bg-gradient-to-b from-amber-500/10 via-kb-surface-2 to-kb-surface-3/80 border-2 border-kb-accent/60 shadow-xl relative flex flex-col justify-between gap-4">
               <div class="absolute -top-3 left-6 px-3 py-0.5 rounded-full bg-gold-gradient text-black text-[10px] font-bold uppercase tracking-wider shadow">
-                KB Finvest (Kulwinder Singh)
+                KB Finserv (Kulwinder Singh)
               </div>
               <div class="space-y-4 pt-2">
                 <div class="space-y-1">

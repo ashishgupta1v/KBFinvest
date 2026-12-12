@@ -6,7 +6,7 @@ class LoanCatalogService
 {
     public static function getData(): array
     {
-        $loanLine = 'KB Finvest facilitates introductions to regulated lenders. Sanction, interest rate, charges and final terms are decided solely by the lender. We do not collect loan repayments or hold loan funds.';
+        $loanLine = 'KB Finserv facilitates introductions to regulated lenders. Sanction, interest rate, charges and final terms are decided solely by the lender. We do not collect loan repayments or hold loan funds.';
 
         return [
             'services' => [

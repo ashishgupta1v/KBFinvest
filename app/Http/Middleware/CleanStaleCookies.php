@@ -17,7 +17,7 @@ class CleanStaleCookies
         $response = $next($request);
 
         $allowedCookies = [
-            config('session.cookie', 'kb_finvest_session'),
+            config('session.cookie', 'kb_finserv_session'),
             'XSRF-TOKEN',
         ];
 

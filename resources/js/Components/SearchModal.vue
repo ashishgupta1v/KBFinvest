@@ -154,7 +154,7 @@ onUnmounted(() => window.removeEventListener('keydown', handleKeyDown));
                 <SvgIcon name="i-cal" className="w-4 h-4 text-kb-accent" />
               </Link>
               <a
-                href="https://wa.me/917973461669?text=Hello%20KB%20Finvest,%20I%20have%20a%20query."
+                href="https://wa.me/917973461669?text=Hello%20KB%20Finserv,%20I%20have%20a%20query."
                 target="_blank"
                 rel="noopener"
                 class="p-2.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 dark:bg-emerald-950/20 dark:hover:bg-emerald-950/40 border border-emerald-500/30 transition flex items-center justify-between group"

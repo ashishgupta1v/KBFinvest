@@ -12,19 +12,19 @@ class LegalCatalogService
                 'sections' => [
                     [
                         'heading' => 'Who we are',
-                        'content' => 'KB Finvest is the financial distribution and facilitation practice of Kulwinder Singh, located at 179-A, St. No. 1, Central Town, Near Hotel Keys, Ludhiana, Punjab - 142022.',
+                        'content' => 'KB Finserv is the financial distribution and facilitation practice of Kulwinder Singh, located at 179-A, St. No. 1, Central Town, Near Hotel Keys, Ludhiana, Punjab - 142022.',
                     ],
                     [
                         'heading' => 'Remuneration & Commissions',
-                        'content' => 'On Mutual Funds, KB Finvest receives trailing distribution commissions paid directly by the respective Asset Management Companies (AMCs) as permitted under SEBI regulations. On Insurance products, standard statutory brokerage is paid by licensed insurance companies. On Loan facilitations, any applicable referral payout is made by the lending institution. No separate fee is charged to the client.',
+                        'content' => 'On Mutual Funds, KB Finserv receives trailing distribution commissions paid directly by the respective Asset Management Companies (AMCs) as permitted under SEBI regulations. On Insurance products, standard statutory brokerage is paid by licensed insurance companies. On Loan facilitations, any applicable referral payout is made by the lending institution. No separate fee is charged to the client.',
                     ],
                     [
                         'heading' => 'Nomenclature & RIA Status',
-                        'content' => 'KB Finvest acts as a mutual fund distributor and loan/insurance facilitator. The practice does NOT hold SEBI Registered Investment Adviser (RIA) certification and does NOT charge advisory fees.',
+                        'content' => 'KB Finserv acts as a mutual fund distributor and loan/insurance facilitator. The practice does NOT hold SEBI Registered Investment Adviser (RIA) certification and does NOT charge advisory fees.',
                     ],
                     [
                         'heading' => 'Custody & Payment Safety',
-                        'content' => 'KB Finvest never handles client investment or loan funds directly. All mutual fund payments are processed directly to the AMC or through BSE Star MF / NSE NMF platforms. Loan repayments and insurance premiums must be made directly to the respective regulated institutions.',
+                        'content' => 'KB Finserv never handles client investment or loan funds directly. All mutual fund payments are processed directly to the AMC or through BSE Star MF / NSE NMF platforms. Loan repayments and insurance premiums must be made directly to the respective regulated institutions.',
                     ],
                 ],
             ],
@@ -66,7 +66,7 @@ class LegalCatalogService
                 'title' => 'Grievance Redressal Mechanism',
                 'sections' => [
                     [
-                        'heading' => 'Step 1: Contact KB Finvest Directly',
+                        'heading' => 'Step 1: Contact KB Finserv Directly',
                         'content' => 'Reach out to Kulwinder Singh directly at +91 79734 61669 or email ks_sandhu07@yahoo.co.in. Most queries and concerns are resolved within 24–48 working hours.',
                     ],
                     [

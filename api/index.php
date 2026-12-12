@@ -53,9 +53,9 @@ if (! getenv('SESSION_DRIVER') || getenv('SESSION_DRIVER') === 'cookie' || geten
 }
 
 if (! getenv('SESSION_COOKIE')) {
-    putenv('SESSION_COOKIE=kb_finvest_session');
-    $_ENV['SESSION_COOKIE'] = 'kb_finvest_session';
-    $_SERVER['SESSION_COOKIE'] = 'kb_finvest_session';
+    putenv('SESSION_COOKIE=kb_finserv_session');
+    $_ENV['SESSION_COOKIE'] = 'kb_finserv_session';
+    $_SERVER['SESSION_COOKIE'] = 'kb_finserv_session';
 }
 
 if (! getenv('SESSION_LIFETIME') || getenv('SESSION_LIFETIME') === '0') {
@@ -65,9 +65,9 @@ if (! getenv('SESSION_LIFETIME') || getenv('SESSION_LIFETIME') === '0') {
 }
 
 if (! getenv('APP_NAME')) {
-    putenv('APP_NAME=KB Finvest');
-    $_ENV['APP_NAME'] = 'KB Finvest';
-    $_SERVER['APP_NAME'] = 'KB Finvest';
+    putenv('APP_NAME=KB Finserv');
+    $_ENV['APP_NAME'] = 'KB Finserv';
+    $_SERVER['APP_NAME'] = 'KB Finserv';
 }
 
 if (! getenv('CACHE_STORE') || getenv('CACHE_STORE') === 'file') {

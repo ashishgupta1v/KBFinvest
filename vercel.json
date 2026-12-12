@@ -36,9 +36,9 @@
     "CACHE_STORE": "array",
     "CACHE_DRIVER": "array",
     "SESSION_DRIVER": "database",
-    "SESSION_COOKIE": "kb_finvest_session",
+    "SESSION_COOKIE": "kb_finserv_session",
     "SESSION_LIFETIME": "120",
-    "APP_NAME": "KB Finvest",
+    "APP_NAME": "KB Finserv",
     "LOG_CHANNEL": "stderr",
     "MAKE_BOOKING_WEBHOOK_URL": "https://hook.eu1.make.com/899tbmofa1ts5nqdenlq16t5abhtgd1b",
     "ZAPIER_BOOKING_WEBHOOK_URL": "https://hook.eu1.make.com/899tbmofa1ts5nqdenlq16t5abhtgd1b"

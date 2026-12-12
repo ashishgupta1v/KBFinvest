@@ -26,7 +26,7 @@ class SendLeadWebhook
 
             $response = Http::timeout(5)
                 ->withHeaders([
-                    'User-Agent' => 'KBFinvest-Webhook/1.0',
+                    'User-Agent' => 'KBFinserv-Webhook/1.0',
                     'Content-Type' => 'application/json',
                 ])
                 ->post($url, $payload);

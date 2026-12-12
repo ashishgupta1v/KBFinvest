@@ -6,7 +6,7 @@ import { createInertiaApp } from '@inertiajs/vue3';
 import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
 import { vReveal } from './Composables/useScrollReveal';
 
-const appName = import.meta.env.VITE_APP_NAME || 'KB Finvest';
+const appName = import.meta.env.VITE_APP_NAME || 'KB Finserv';
 
 createInertiaApp({
     title: (title) => `${title} — ${appName}`,

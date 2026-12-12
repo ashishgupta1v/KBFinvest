@@ -215,7 +215,7 @@ function submitInquiry() {
                   class="mt-0.5 accent-amber-400 shrink-0 cursor-pointer"
                 />
                 <label for="consent" class="cursor-pointer leading-relaxed">
-                  I consent to KB Finvest contacting me regarding this specific enquiry. I understand my data is protected under the DPDP framework and will never be shared for third-party marketing.
+                  I consent to KB Finserv contacting me regarding this specific enquiry. I understand my data is protected under the DPDP framework and will never be shared for third-party marketing.
                 </label>
               </div>
 
@@ -285,13 +285,13 @@ function submitInquiry() {
                   <span>ks_sandhu07@yahoo.co.in</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/kb_finvest_"
+                  href="https://www.instagram.com/kbfinserv"
                   target="_blank"
                   rel="noopener"
                   class="p-3 min-h-[44px] rounded-xl bg-pink-500/10 hover:bg-pink-500/20 border border-pink-500/30 text-pink-700 dark:bg-pink-950/20 dark:hover:bg-pink-950/40 dark:text-pink-300 font-semibold transition flex items-center gap-3 text-xs"
                 >
                   <SvgIcon name="instagram" className="w-4 h-4 text-pink-600 dark:text-pink-400" />
-                  <span>Instagram: @kb_finvest_</span>
+                  <span>Instagram: @kbfinserv</span>
                 </a>
               </div>
             </div>

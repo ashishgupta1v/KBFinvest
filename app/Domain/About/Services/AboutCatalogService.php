@@ -8,15 +8,15 @@ class AboutCatalogService
     {
         return [
             'aboutParagraphs' => [
-                'KB Finvest is the practice of <strong>Kulwinder Singh</strong> in Central Town, Ludhiana. It exists for a simple reason: most people are sold financial products one at a time, by different people, with nobody looking at how the pieces fit together.',
+                'KB Finserv is the practice of <strong>Kulwinder Singh</strong> in Central Town, Ludhiana. It exists for a simple reason: most people are sold financial products one at a time, by different people, with nobody looking at how the pieces fit together.',
                 'The work here is the opposite of that. A first meeting is a conversation about your household — what comes in, who depends on it, what you owe, and what would happen if your income stopped for six months. Products come afterwards, and only where they answer a real question.',
                 'Across mutual funds, professionally managed portfolios, life, health and motor insurance, and the full loan suite, Kulwinder works with the documents rather than the brochures: the scheme information document, the policy wording, the sanction letter. Those are the pages that decide what you actually receive.',
                 'Clients here are salaried families building their first corpus, MSME owners in Ludhiana needing working capital or collateral-free finance, senior citizens looking for honest health cover, and business owners with accounts that have slipped and need a calm plan rather than a lecture.',
             ],
             'registrations' => [
-                ['k' => 'Legal Entity', 'v' => 'KB Finvest', 'hint' => 'Registered proprietorship in Ludhiana, Punjab'],
+                ['k' => 'Legal Entity', 'v' => 'KB Finserv', 'hint' => 'Registered proprietorship in Ludhiana, Punjab'],
                 ['k' => 'AMFI ARN', 'v' => 'ARN-178400', 'hint' => 'AMFI Registered Mutual Fund Distributor'],
-                ['k' => 'SEBI RIA', 'v' => 'Not Registered', 'hint' => 'KB Finvest does not offer fee-based investment advice'],
+                ['k' => 'SEBI RIA', 'v' => 'Not Registered', 'hint' => 'KB Finserv does not offer fee-based investment advice'],
                 ['k' => 'EUIN', 'v' => 'To be confirmed', 'hint' => 'Employee Unique Identification Number'],
                 ['k' => 'Insurance Channel', 'v' => 'Licensed POSP / Corporate Intermediary', 'hint' => 'IRDAI compliant distribution'],
             ],
@@ -39,16 +39,16 @@ class AboutCatalogService
             ],
             'fees' => [
                 'Advice, planning and the annual review are free to you.',
-                'On mutual funds, KB Finvest is paid a distribution commission by the asset management company out of the scheme — never by an extra charge to you.',
+                'On mutual funds, KB Finserv is paid a distribution commission by the asset management company out of the scheme — never by an extra charge to you.',
                 'On insurance, the insurer pays a standard commission that is built into the premium set by the insurer, not added on top.',
-                'On loans, any fee is charged by the lender; KB Finvest does not collect processing fees, deposits or EMI payments from you.',
-                'We do not charge a separate advisory fee. Charging one would require SEBI Investment Adviser registration, which KB Finvest does not hold.',
+                'On loans, any fee is charged by the lender; KB Finserv does not collect processing fees, deposits or EMI payments from you.',
+                'We do not charge a separate advisory fee. Charging one would require SEBI Investment Adviser registration, which KB Finserv does not hold.',
             ],
             'never' => [
                 'Promise a return, a sanction, an allotment or a settlement.',
                 'Rank one insurer or fund as "the best" — we show you the wording and the numbers instead.',
                 'Ask you to transfer money to a personal account. Payments go directly to the AMC, the insurer or the lender.',
-                'Ask for your net banking password, card PIN or OTP. Nobody from KB Finvest ever will.',
+                'Ask for your net banking password, card PIN or OTP. Nobody from KB Finserv ever will.',
                 'Sell you a product you cannot explain back to us in your own words.',
             ],
         ];

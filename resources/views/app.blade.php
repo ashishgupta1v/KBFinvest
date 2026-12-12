@@ -3,9 +3,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title inertia>KB Finvest — Mutual Funds, Insurance &amp; Loans in Ludhiana | Invest Smart. Grow Secure.</title>
-    <meta name="description" content="KB Finvest, Ludhiana. Mutual funds, PMS introductions, shares &amp; bonds, health, life and motor insurance, and a full loan suite including CGTMSE collateral-free finance. Relationship-led guidance from Kulwinder Singh. Call 79734 61669.">
-    <meta name="author" content="KB Finvest">
+    <title inertia>KB Finserv — Mutual Funds, Insurance &amp; Loans in Ludhiana | Invest Smart. Grow Secure.</title>
+    <meta name="description" content="KB Finserv, Ludhiana. Mutual funds, PMS introductions, shares &amp; bonds, health, life and motor insurance, and a full loan suite including CGTMSE collateral-free finance. Relationship-led guidance from Kulwinder Singh. Call 79734 61669.">
+    <meta name="author" content="KB Finserv">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <meta name="theme-color" content="#070E1C">
     <meta name="format-detection" content="telephone=yes">
@@ -17,23 +17,23 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..700&display=swap" rel="stylesheet">
     
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/kb-finvest-mark.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/kb-finserv-mark.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="apple-touch-icon" href="/images/kb-finvest-mark.png">
+    <link rel="apple-touch-icon" href="/images/kb-finserv-mark.png">
 
     <!-- Open Graph / WhatsApp / LinkedIn -->
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="KB Finvest">
-    <meta property="og:title" content="KB Finvest — Mutual Funds, Insurance &amp; Loans in Ludhiana">
+    <meta property="og:site_name" content="KB Finserv">
+    <meta property="og:title" content="KB Finserv — Mutual Funds, Insurance &amp; Loans in Ludhiana">
     <meta property="og:description" content="Relationship-led financial guidance from Kulwinder Singh. Mutual funds, PMS introductions, insurance, and loan facilitation. Invest Smart. Grow Secure.">
-    <meta property="og:image" content="{{ url('/images/kb-finvest-logo.png') }}">
-    <meta property="og:image:alt" content="KB Finvest — Invest Smart. Grow Secure.">
+    <meta property="og:image" content="{{ url('/images/kb-finserv-logo.png') }}">
+    <meta property="og:image:alt" content="KB Finserv — Invest Smart. Grow Secure.">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="KB Finvest — Mutual Funds, Insurance &amp; Loans in Ludhiana">
+    <meta name="twitter:title" content="KB Finserv — Mutual Funds, Insurance &amp; Loans in Ludhiana">
     <meta name="twitter:description" content="Relationship-led financial guidance from Kulwinder Singh. Mutual funds, PMS introductions, insurance, and loan facilitation. Invest Smart. Grow Secure.">
-    <meta name="twitter:image" content="{{ url('/images/kb-finvest-logo.png') }}">
+    <meta name="twitter:image" content="{{ url('/images/kb-finserv-logo.png') }}">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @inertiaHead

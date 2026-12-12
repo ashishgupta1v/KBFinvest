@@ -154,7 +154,7 @@ function scrollToTop() {
             <span class="hidden sm:inline font-mono">{{ site.phoneDisplay }}</span>
           </a>
           <a
-            :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finvest,%20I%20would%20like%20to%20consult%20you.`"
+            :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finserv,%20I%20would%20like%20to%20consult%20you.`"
             target="_blank"
             rel="noopener"
             class="hover:text-emerald-400 transition flex items-center gap-1 text-emerald-500 font-medium"
@@ -164,11 +164,11 @@ function scrollToTop() {
             <span class="text-[11px] sm:text-xs">WhatsApp</span>
           </a>
           <a
-            href="https://www.instagram.com/kb_finvest_"
+            href="https://www.instagram.com/kbfinserv"
             target="_blank"
             rel="noopener"
             class="hover:text-pink-400 transition flex items-center gap-1 text-pink-400/90 font-medium"
-            title="Follow @kb_finvest_ on Instagram"
+            title="Follow @kbfinserv on Instagram"
           >
             <SvgIcon name="instagram" className="w-3.5 h-3.5 text-pink-400 shrink-0" />
             <span class="hidden sm:inline text-[11px] sm:text-xs">Instagram</span>
@@ -184,7 +184,7 @@ function scrollToTop() {
       ]"
     >
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between gap-4">
-        <!-- Full Authentic KB Finvest Brand Logo -->
+        <!-- Full Authentic KB Finserv Brand Logo -->
         <Link href="/" class="flex items-center shrink-0 group py-1" @click="closeDropdownNow">
           <KbLogo
             :is-scrolled="isScrolled"
@@ -711,12 +711,12 @@ function scrollToTop() {
             <SvgIcon name="i-wa" className="w-4 h-4" /> Message on WhatsApp
           </a>
           <a
-            href="https://www.instagram.com/kb_finvest_"
+            href="https://www.instagram.com/kbfinserv"
             target="_blank"
             rel="noopener"
             class="w-full text-center py-2.5 rounded-xl border border-pink-500/30 text-pink-700 bg-pink-500/10 hover:bg-pink-500/20 dark:border-pink-500/40 dark:text-pink-400 dark:bg-pink-950/20 font-medium text-xs flex items-center justify-center gap-2"
           >
-            <SvgIcon name="instagram" className="w-4 h-4" /> Follow @kb_finvest_ on Instagram
+            <SvgIcon name="instagram" className="w-4 h-4" /> Follow @kbfinserv on Instagram
           </a>
         </div>
       </div>
@@ -742,7 +742,7 @@ function scrollToTop() {
       class="hidden lg:flex fixed bottom-6 right-6 z-40 items-center gap-2.5 transition-all duration-300 animate-in fade-in slide-in-from-bottom-3"
     >
       <a
-        :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finvest,%20I%20would%20like%20to%20consult%20you.`"
+        :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finserv,%20I%20would%20like%20to%20consult%20you.`"
         target="_blank"
         rel="noopener"
         class="h-11 px-4 rounded-full bg-emerald-600 border border-emerald-500 text-white font-bold text-xs flex items-center gap-2 shadow-xl shadow-emerald-600/30 hover:bg-emerald-700 dark:bg-emerald-950/90 dark:border-emerald-500/50 dark:text-emerald-300 dark:shadow-emerald-950/60 dark:hover:bg-emerald-900/90 hover:scale-105 active:scale-95 transition backdrop-blur-md"
@@ -770,7 +770,7 @@ function scrollToTop() {
     <!-- Mobile Sticky Quick Concierge Bar with Safe Area Support -->
     <aside class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-kb-surface/95 backdrop-blur-xl border-t border-kb-border/40 px-3 sm:px-4 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom,0px))] shadow-2xl flex items-center justify-between gap-2.5 sm:gap-3">
       <a
-        :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finvest,%20I%20would%20like%20to%20consult%20you.`"
+        :href="`https://wa.me/${site.wa}?text=Hello%20KB%20Finserv,%20I%20would%20like%20to%20consult%20you.`"
         target="_blank"
         rel="noopener"
         class="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-700 hover:bg-emerald-500/25 dark:bg-emerald-950/50 dark:border-emerald-500/40 dark:text-emerald-400 font-semibold text-xs active:scale-95 transition min-h-[44px]"
@@ -823,13 +823,13 @@ function scrollToTop() {
               <div>✉️ ks_sandhu07@yahoo.co.in</div>
               <div class="pt-1.5">
                 <a
-                  href="https://www.instagram.com/kb_finvest_"
+                  href="https://www.instagram.com/kbfinserv"
                   target="_blank"
                   rel="noopener"
                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-pink-500/10 hover:bg-pink-500/20 border border-pink-500/30 text-pink-700 dark:text-pink-400 text-xs font-semibold transition"
                 >
                   <SvgIcon name="instagram" className="w-3.5 h-3.5" />
-                  <span>@kb_finvest_</span>
+                  <span>@kbfinserv</span>
                 </a>
               </div>
             </div>
@@ -911,7 +911,7 @@ function scrollToTop() {
             waiting periods are governed entirely by the policy wording issued by the insurer.
           </p>
           <p>
-            <strong>Loans:</strong> KB Finvest facilitates introductions to regulated lenders. Sanction, interest rate,
+            <strong>Loans:</strong> KB Finserv facilitates introductions to regulated lenders. Sanction, interest rate,
             charges and final terms are decided solely by the lender. We do not collect loan repayments or hold loan funds.
           </p>
         </div>
@@ -919,7 +919,7 @@ function scrollToTop() {
         <!-- Copyright & Legal Links -->
         <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div>
-            © {{ new Date().getFullYear() }} KB Finvest. All rights reserved. Ludhiana, Punjab.
+            © {{ new Date().getFullYear() }} KB Finserv. All rights reserved. Ludhiana, Punjab.
           </div>
           <div class="flex items-center gap-6">
             <Link href="/legal/privacy" class="hover:text-kb-text transition">Privacy Notice</Link>

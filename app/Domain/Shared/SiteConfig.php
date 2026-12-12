@@ -7,7 +7,7 @@ class SiteConfig
     public static function get(): array
     {
         return [
-            'brand' => 'KB Finvest',
+            'brand' => 'KB Finserv',
             'tagline' => 'Invest Smart. Grow Secure.',
             'owner' => 'Kulwinder Singh',
             'ownerRole' => 'Founder · Mutual Fund Distributor',

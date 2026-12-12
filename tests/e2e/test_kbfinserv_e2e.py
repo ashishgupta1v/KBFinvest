@@ -1,5 +1,5 @@
 """
-KB Finvest - Comprehensive End-to-End Test Suite (Playwright)
+KB Finserv - Comprehensive End-to-End Test Suite (Playwright)
 Covers all critical user journeys, calculators, booking, contact, responsiveness, theme toggle, and error sentinels.
 """
 
@@ -17,7 +17,7 @@ BASE_URL = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8003"
 
 def run_e2e_tests():
     print(f"\n=======================================================")
-    print(f"[START] Starting KB Finvest Comprehensive E2E Testing Suite")
+    print(f"[START] Starting KB Finserv Comprehensive E2E Testing Suite")
     print(f"[TARGET] Target URL: {BASE_URL}")
     print(f"=======================================================\n")
 
@@ -59,7 +59,7 @@ def run_e2e_tests():
             page.wait_for_selector("header")
             
             # 1.1 Brand Title & Logo
-            assert "KB Finvest" in page.title(), f"Unexpected title: {page.title()}"
+            assert "KB Finserv" in page.title(), f"Unexpected title: {page.title()}"
             logo = page.locator("header a[href='/'] img").first
             assert logo.is_visible(), "Header logo is not visible"
 
@@ -203,7 +203,7 @@ def run_e2e_tests():
             
             report_preview = page.locator("#kb-print-report")
             assert report_preview.is_visible(), "Print Report modal preview is not visible"
-            assert page.locator("text=KB Finvest Advisory").first.is_visible(), "Letterhead missing in PDF preview"
+            assert page.locator("text=KB Finserv Advisory").first.is_visible(), "Letterhead missing in PDF preview"
             
             cancel_btn = page.locator("button:has-text('Cancel')").first
             cancel_btn.click()
@@ -255,7 +255,7 @@ def run_e2e_tests():
 
             email_input = page.locator("#book-email")
             if email_input.is_visible():
-                email_input.fill("verifier@kbfinvest.com")
+                email_input.fill("verifier@kbfinserv.com")
 
             submit_btn = page.locator("button:has-text('Confirm 30-Min Consultation')")
             assert submit_btn.is_visible(), "Booking submit button not visible"
@@ -342,7 +342,7 @@ def run_e2e_tests():
             main.locator("text=Kulwinder Singh").first.wait_for(state="visible", timeout=5000)
             main.locator("text=ARN-178400").first.wait_for(state="visible", timeout=5000)
             main.locator("text=The Conventional Product-Led Pitch").first.wait_for(state="attached", timeout=5000)
-            main.locator("text=How KB Finvest Runs Instead").first.wait_for(state="attached", timeout=5000)
+            main.locator("text=How KB Finserv Runs Instead").first.wait_for(state="attached", timeout=5000)
 
             # 7.6 Resources Page
             page.goto(f"{BASE_URL}/resources", wait_until="networkidle")

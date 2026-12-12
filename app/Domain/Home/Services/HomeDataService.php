@@ -32,11 +32,11 @@ class HomeDataService
             ],
             'flow' => [
                 ['ic' => 'i-users', 't' => 'You', 'd' => 'Your bank account, your PAN, your signature. Payment leaves your account only when you authorise it.'],
-                ['ic' => 'i-shield', 't' => 'KB Finvest', 'd' => 'Advice, comparison, paperwork, follow-up and claim support. No funds, no custody, no payments — ever.', 'mid' => true],
+                ['ic' => 'i-shield', 't' => 'KB Finserv', 'd' => 'Advice, comparison, paperwork, follow-up and claim support. No funds, no custody, no payments — ever.', 'mid' => true],
                 ['ic' => 'i-bank', 't' => 'The Institution', 'd' => 'The asset management company, insurer, portfolio manager or lender. They hold the money and issue the contract.'],
             ],
             'flowNote' => [
-                't' => 'Nobody from KB Finvest will ever ask you to transfer money to a personal account.',
+                't' => 'Nobody from KB Finserv will ever ask you to transfer money to a personal account.',
                 'd' => 'Mutual fund payments go to the AMC. Premiums go to the insurer. Loan repayments go to the lender. If anyone claiming to represent us asks otherwise, end the conversation and call the office number published on this site.',
             ],
             'safety' => [

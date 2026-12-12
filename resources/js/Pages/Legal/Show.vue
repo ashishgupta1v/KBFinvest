@@ -18,7 +18,7 @@ const activeSlug = computed(() => props.data.slug || 'disclosures');
 
 <template>
   <AppLayout>
-    <Head :title="`${currentDoc.title} — KB Finvest Regulatory & Compliance`" />
+    <Head :title="`${currentDoc.title} — KB Finserv Regulatory & Compliance`" />
 
     <!-- Hero Header with Ambient Glow -->
     <section class="relative py-16 lg:py-20 border-b border-kb-line bg-gradient-to-b from-kb-surface-2/60 via-kb-surface/40 to-kb-surface overflow-hidden">
@@ -76,7 +76,7 @@ const activeSlug = computed(() => props.data.slug || 'disclosures');
               <div class="pt-5 border-t border-kb-line text-xs text-kb-muted space-y-2.5">
                 <div class="flex items-center justify-between">
                   <span class="text-kb-muted">Practice:</span>
-                  <span class="font-bold text-kb-text">KB Finvest (Kulwinder Singh)</span>
+                  <span class="font-bold text-kb-text">KB Finserv (Kulwinder Singh)</span>
                 </div>
                 <div class="flex items-center justify-between">
                   <span class="text-kb-muted">ARN Number:</span>
@@ -149,7 +149,7 @@ const activeSlug = computed(() => props.data.slug || 'disclosures');
               <div class="p-5 rounded-2xl border border-amber-500/30 bg-amber-500/10 text-xs sm:text-sm text-amber-950 dark:text-amber-200/90 leading-relaxed flex gap-3.5 items-start">
                 <SvgIcon name="shield-alert" class="w-5 h-5 flex-shrink-0 text-amber-600 dark:text-amber-400 mt-0.5" />
                 <div>
-                  <strong>Statutory Notice:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully. KB Finvest does not provide portfolio management or stock advisory under SEBI RIA regulations. All financial figures shown on this site are indicative illustrations.
+                  <strong>Statutory Notice:</strong> Mutual fund investments are subject to market risks, read all scheme related documents carefully. KB Finserv does not provide portfolio management or stock advisory under SEBI RIA regulations. All financial figures shown on this site are indicative illustrations.
                 </div>
               </div>
 
