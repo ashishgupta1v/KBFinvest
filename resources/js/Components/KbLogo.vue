@@ -33,7 +33,7 @@ defineProps({
       src="/images/kb-finserv-logo-transparent.png"
       :alt="alt"
       class="w-auto h-full object-contain pointer-events-none select-none"
-      width="1918"
+      width="1915"
       height="592"
       loading="eager"
       decoding="async"
